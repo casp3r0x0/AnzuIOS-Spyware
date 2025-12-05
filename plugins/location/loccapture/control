@@ -1,0 +1,9 @@
+Package: com.anzu.loccapture
+Name: Location Capture CLI
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Command-line tool to capture device location on iOS 16+ rootless jailbreak
+Maintainer: Anzu
+Author: Anzu
+Section: Utilities
+Depends: firmware (>= 16.0)

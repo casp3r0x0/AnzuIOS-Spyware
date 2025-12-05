@@ -1,0 +1,10 @@
+Package: com.anzu.loccapture.locationd
+Name: LocCapture SpringBoard Hook
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Location capture daemon injected into SpringBoard
+Maintainer: Anzu
+Author: Anzu
+Section: Tweaks
+Depends: firmware (>= 16.0)
+

@@ -1,0 +1,9 @@
+---
+triple:          'arm64e-apple-darwin'
+binary-path:     '/Users/hassanali/Desktop/boraq/location/loccapture/.theos/obj/debug/arm64e/loccapture'
+relocations:
+  - { offset: 0x1E, size: 0x8, addend: 0x0, symName: __Z10printUsagePKc, symObjAddr: 0x0, symBinAddr: 0x100004000, symSize: 0x14C }
+  - { offset: 0x3E, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x14C, symBinAddr: 0x10000414C, symSize: 0x748 }
+  - { offset: 0x63, size: 0x8, addend: 0x0, symName: __ZZ4mainE12long_options, symObjAddr: 0xED8, symBinAddr: 0x10000C000, symSize: 0x0 }
+  - { offset: 0x1D0, size: 0x8, addend: 0x0, symName: __Z10printUsagePKc, symObjAddr: 0x0, symBinAddr: 0x100004000, symSize: 0x14C }
+...

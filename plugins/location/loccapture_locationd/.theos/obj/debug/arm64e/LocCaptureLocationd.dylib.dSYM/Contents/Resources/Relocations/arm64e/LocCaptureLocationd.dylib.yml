@@ -1,0 +1,45 @@
+---
+triple:          'arm64e-apple-darwin'
+binary-path:     '/Users/hassanali/Desktop/boraq/location/loccapture_locationd/.theos/obj/debug/arm64e/LocCaptureLocationd.dylib'
+relocations:
+  - { offset: 0x1E, size: 0x8, addend: 0x0, symName: __logosLocalCtor_f456ea7b, symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x1AC }
+  - { offset: 0x37, size: 0x8, addend: 0x0, symName: _g_lastLocation, symObjAddr: 0xAB50, symBinAddr: 0x101F8, symSize: 0x0 }
+  - { offset: 0x21A, size: 0x8, addend: 0x0, symName: _g_locationLock, symObjAddr: 0xAB58, symBinAddr: 0x10200, symSize: 0x0 }
+  - { offset: 0x293, size: 0x8, addend: 0x0, symName: _g_locationSemaphore, symObjAddr: 0xAB60, symBinAddr: 0x10208, symSize: 0x0 }
+  - { offset: 0x2C6, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManager$onClientEventLocation$', symObjAddr: 0xAB68, symBinAddr: 0x10210, symSize: 0x0 }
+  - { offset: 0x5DC, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManager$startUpdatingLocation', symObjAddr: 0xAB70, symBinAddr: 0x10218, symSize: 0x0 }
+  - { offset: 0x602, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManager$stopUpdatingLocation', symObjAddr: 0xAB78, symBinAddr: 0x10220, symSize: 0x0 }
+  - { offset: 0x617, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManager$setDelegate$', symObjAddr: 0xAB80, symBinAddr: 0x10228, symSize: 0x0 }
+  - { offset: 0x642, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManager$location', symObjAddr: 0xAB88, symBinAddr: 0x10230, symSize: 0x0 }
+  - { offset: 0x66C, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLDaemon$handleLocationUpdate$', symObjAddr: 0xAB90, symBinAddr: 0x10238, symSize: 0x0 }
+  - { offset: 0x6B1, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLDaemon$sendLocation$toClient$', symObjAddr: 0xAB98, symBinAddr: 0x10240, symSize: 0x0 }
+  - { offset: 0x6E1, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLDaemon$onClientManagerStateTrackerNotification$', symObjAddr: 0xABA0, symBinAddr: 0x10248, symSize: 0x0 }
+  - { offset: 0x70C, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationInternalClient$setLocation$', symObjAddr: 0xABA8, symBinAddr: 0x10250, symSize: 0x0 }
+  - { offset: 0x747, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationManagerInternal$didUpdateLocations$', symObjAddr: 0xABB0, symBinAddr: 0x10258, symSize: 0x0 }
+  - { offset: 0x7A4, size: 0x8, addend: 0x0, symName: '__logos_orig$_ungrouped$CLLocationProvider$locationProvider$didUpdateLocation$', symObjAddr: 0xABB8, symBinAddr: 0x10260, symSize: 0x0 }
+  - { offset: 0x7E5, size: 0x8, addend: 0x0, symName: _serverSocket, symObjAddr: 0x5140, symBinAddr: 0x101F0, symSize: 0x0 }
+  - { offset: 0x811, size: 0x8, addend: 0x0, symName: __logosLocalCtor_f456ea7b, symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0x1AC }
+  - { offset: 0x887, size: 0x8, addend: 0x0, symName: _logDebug, symObjAddr: 0x1AC, symBinAddr: 0x41AC, symSize: 0x124 }
+  - { offset: 0x8C7, size: 0x8, addend: 0x0, symName: ____logosLocalCtor_f456ea7b_block_invoke, symObjAddr: 0x2D0, symBinAddr: 0x42D0, symSize: 0x38 }
+  - { offset: 0x8F1, size: 0x8, addend: 0x0, symName: __logosLocalInit, symObjAddr: 0x308, symBinAddr: 0x4308, symSize: 0x250 }
+  - { offset: 0x961, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManager$onClientEventLocation$', symObjAddr: 0x558, symBinAddr: 0x4558, symSize: 0x13C }
+  - { offset: 0x9A1, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManager$startUpdatingLocation', symObjAddr: 0x694, symBinAddr: 0x4694, symSize: 0x44 }
+  - { offset: 0x9D3, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManager$stopUpdatingLocation', symObjAddr: 0x6D8, symBinAddr: 0x46D8, symSize: 0x44 }
+  - { offset: 0xA05, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManager$setDelegate$', symObjAddr: 0x71C, symBinAddr: 0x471C, symSize: 0xAC }
+  - { offset: 0xA45, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManager$location', symObjAddr: 0x7C8, symBinAddr: 0x47C8, symSize: 0x280 }
+  - { offset: 0xA89, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLDaemon$handleLocationUpdate$', symObjAddr: 0xA48, symBinAddr: 0x4A48, symSize: 0x13C }
+  - { offset: 0xAC9, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLDaemon$sendLocation$toClient$', symObjAddr: 0xB84, symBinAddr: 0x4B84, symSize: 0x174 }
+  - { offset: 0xB17, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLDaemon$onClientManagerStateTrackerNotification$', symObjAddr: 0xCF8, symBinAddr: 0x4CF8, symSize: 0x74 }
+  - { offset: 0xB57, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationInternalClient$setLocation$', symObjAddr: 0xD6C, symBinAddr: 0x4D6C, symSize: 0x144 }
+  - { offset: 0xB97, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationManagerInternal$didUpdateLocations$', symObjAddr: 0xEB0, symBinAddr: 0x4EB0, symSize: 0x1DC }
+  - { offset: 0xBEB, size: 0x8, addend: 0x0, symName: '__logos_method$_ungrouped$CLLocationProvider$locationProvider$didUpdateLocation$', symObjAddr: 0x108C, symBinAddr: 0x508C, symSize: 0x174 }
+  - { offset: 0xC39, size: 0x8, addend: 0x0, symName: _startSocketServer, symObjAddr: 0x1200, symBinAddr: 0x5200, symSize: 0x2A4 }
+  - { offset: 0xC7E, size: 0x8, addend: 0x0, symName: ___startSocketServer_block_invoke, symObjAddr: 0x14A4, symBinAddr: 0x54A4, symSize: 0x4F8 }
+  - { offset: 0xDA0, size: 0x8, addend: 0x0, symName: _captureLocationDirect, symObjAddr: 0x199C, symBinAddr: 0x599C, symSize: 0x14F4 }
+  - { offset: 0xF5B, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x2E90, symBinAddr: 0x6E90, symSize: 0x58 }
+  - { offset: 0xF7F, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x2EE8, symBinAddr: 0x6EE8, symSize: 0x30 }
+  - { offset: 0xF9B, size: 0x8, addend: 0x0, symName: ___captureLocationDirect_block_invoke, symObjAddr: 0x2F18, symBinAddr: 0x6F18, symSize: 0x50C }
+  - { offset: 0x1008, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x3424, symBinAddr: 0x7424, symSize: 0x3C }
+  - { offset: 0x102C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r, symObjAddr: 0x3460, symBinAddr: 0x7460, symSize: 0x30 }
+  - { offset: 0x1048, size: 0x8, addend: 0x0, symName: _triggerMapsForLocation, symObjAddr: 0x3490, symBinAddr: 0x7490, symSize: 0x330 }
+...
