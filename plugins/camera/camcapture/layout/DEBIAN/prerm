@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Pre-removal script for camcapture
+
+echo "Removing Camera Capture CLI..."
+
+exit 0

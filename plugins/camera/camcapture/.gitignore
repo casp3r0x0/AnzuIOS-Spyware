@@ -1,0 +1,78 @@
+# Theos build files
+.theos/
+obj/
+packages/
+.debmake/
+
+# Object files
+*.o
+*.obj
+*.lo
+
+# Libraries
+*.a
+*.lib
+*.dylib
+*.deb
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+
+# Folders
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# Logs
+*.log
+
+# Testing
+test/
+tests/
+*.test
+
+# Documentation build
+docs/_build/
+
+# Package manager
+node_modules/
+vendor/
+
+# Other
+*.rej
+*.orig
+.*.swp

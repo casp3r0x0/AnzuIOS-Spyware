@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>platform-application</key>
+	<true/>
+	<key>com.apple.private.security.no-container</key>
+	<true/>
+	<key>com.apple.private.skip-library-validation</key>
+	<true/>
+	<key>run-unsigned-code</key>
+	<true/>
+	<key>get-task-allow</key>
+	<true/>
+	<key>com.apple.security.iokit-user-client-class</key>
+	<array>
+		<string>IOUserClient</string>
+		<string>AppleCamIn</string>
+	</array>
+	<key>com.apple.private.avfoundation.allow-offline-media-access</key>
+	<true/>
+	<key>com.apple.private.coremedia</key>
+	<true/>
+	<key>com.apple.private.avfoundation.allow-camera-access</key>
+	<true/>
+	<key>com.apple.avfoundation.allow-camera-access</key>
+	<true/>
+	<key>com.apple.private.avfoundation.camera-access</key>
+	<true/>
+	<key>com.apple.private.avfoundation.capture</key>
+	<true/>
+	<key>com.apple.private.tcc.allow</key>
+	<array>
+		<string>kTCCServiceCamera</string>
+		<string>kTCCServiceMicrophone</string>
+	</array>
+	<key>com.apple.tcc.delegated-services</key>
+	<array>
+		<string>kTCCServiceCamera</string>
+	</array>
+	<key>task_for_pid-allow</key>
+	<true/>
+	<key>com.apple.private.security.container-required</key>
+	<false/>
+	<key>com.apple.rootless.restricted-nvram-variables.heritable</key>
+	<true/>
+	<key>com.apple.multitasking.unrestricted</key>
+	<true/>
+	<key>com.apple.avfoundation.multitasking</key>
+	<true/>
+	<key>com.apple.developer.avfoundation.multitasking</key>
+	<true/>
+	<key>com.apple.private.avfoundation.allow-background-camera</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+</dict>
+</plist>

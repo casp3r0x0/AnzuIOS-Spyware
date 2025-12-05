@@ -1,0 +1,9 @@
+Package: com.anzu.camcapture
+Name: Camera Capture CLI
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: CLI tool for capturing photos from front and back cameras on iOS 16+ rootless jailbreak
+Maintainer: Anzu
+Author: Anzu
+Section: Utilities
+Depends: firmware (>= 16.0)

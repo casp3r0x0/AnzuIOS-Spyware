@@ -1,0 +1,9 @@
+Package: com.mic.recorder
+Name: Mic Recorder CLI
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Command-line tool to record microphone audio on iOS 14+ rootless jailbreak
+Maintainer: Anonymous
+Author: Anonymous
+Section: Utilities
+Depends: firmware (>= 14.0)

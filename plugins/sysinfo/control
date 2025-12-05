@@ -1,0 +1,9 @@
+Package: com.anzu.sysinfo
+Name: SysInfo
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: A comprehensive system information CLI tool for iOS rootless jailbreak
+Maintainer: Anzu
+Author: Anzu
+Section: System
+Depends: firmware (>= 14.0)

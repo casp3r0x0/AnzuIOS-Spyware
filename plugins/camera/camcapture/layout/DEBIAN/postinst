@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# Post-installation script for camcapture
+
+# Make sure the binary is executable
+chmod +x /var/jb/usr/bin/camcapture
+
+echo "Camera Capture CLI installed successfully!"
+echo "Usage: camcapture --help"
+
+exit 0

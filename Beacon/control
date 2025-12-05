@@ -1,0 +1,9 @@
+Package: com.anzu.beacon
+Name: Beacon
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Anzu Beacon CLI tool for device management
+Maintainer: Anzu
+Author: Anzu
+Section: System
+Depends: firmware (>= 14.0)

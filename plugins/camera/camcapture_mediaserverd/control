@@ -1,0 +1,9 @@
+Package: com.anzu.camcapture.mediaserverd
+Name: CamCapture (mediaserverd)
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Camera capture via mediaserverd injection
+Maintainer: Anzu
+Author: Anzu
+Section: Tweaks
+Depends: firmware (>= 14.0)
